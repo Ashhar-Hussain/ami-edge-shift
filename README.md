@@ -43,6 +43,12 @@ Open-set detection of the 667 crops from untrained families (AUROC of the maximu
 
 Open the [notebook](notebooks/ami_edge_shift.ipynb) with the Colab badge and run all cells on any GPU runtime (about 15 minutes on an L4). `python scripts/plot_flips.py` redraws the figure from the results file.
 
+## Related studies
+
+- [TinyMWAMNet](https://github.com/Ashhar-Hussain/TinyMWAMNet) and [Evaluation-Code](https://github.com/Ashhar-Hussain/Evaluation-Code): the same question for wildfire detection, where INT8 costs at most 1 point in-domain but up to 5.8 points under shift
+- [urdu-quant-fidelity](https://github.com/Ashhar-Hussain/urdu-quant-fidelity): the same question for language models, across English, Urdu script and Roman Urdu
+- [intent-routing-llm](https://github.com/Ashhar-Hussain/intent-routing-llm): small models versus LLMs under noisy text
+
 ## Data and licence
 
 AMI-Traps: J. Jain et al., "Insect Identification in the Wild: The AMI Dataset", ECCV 2024; data on [Zenodo](https://zenodo.org/records/11358689), MIT licence. Code in this repository: MIT.
