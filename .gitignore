@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+ami_crops/
+.ipynb_checkpoints/
